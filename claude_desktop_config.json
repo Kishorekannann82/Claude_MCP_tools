@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mysql-tools": {
+      "command": "C:\\Users\\Kishore\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "args": [
+        "E:\\Rag\\MCP_Claude\\db_mcp_server.py"
+      ]
+    }
+  },
+  "preferences": {
+    "sidebarMode": "chat",
+    "coworkScheduledTasksEnabled": false
+  }
+}
